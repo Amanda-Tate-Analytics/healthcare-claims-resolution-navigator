@@ -1,23 +1,16 @@
-# Healthcare Claims Resolution Navigator
+# Smart Healthcare Claims Resolution Navigator (v2.0)
 
-A **hybrid Streamlit portfolio prototype** featuring a guided investigation wizard, cross-system progress dashboard, and searchable fictional research guidance.
+An interactive **fictional** healthcare operations portfolio prototype built with Python and Streamlit.
 
-## Scenarios
-- Denied claim despite apparent coverage
-- Potentially incorrect claim processing
-- Coordination of Benefits (COB)
+## Features
+- Guided decision wizard with Next, Back, and Reset
+- Answer-dependent research guidance and pause-on-uncertainty behavior
+- Visual investigation workflow map and progress dashboard
+- Searchable synthetic troubleshooting library
+- Three scenarios: apparent coverage denial, potentially incorrect processing, and COB
 
-## Run locally
-```bash
-python -m pip install -r requirements.txt
-streamlit run app.py
-```
+## Deploy
+The Streamlit Community Cloud entry point is `app.py`. Keep `requirements.txt` with `streamlit>=1.35,<2`. Commit the new `app.py` to the existing GitHub repository's `main` branch to trigger a redeploy.
 
-## Boundaries
-This is a public educational demonstration, **not official UMR policy or a production claims tool**. System names are illustrative navigation labels based on the project brief. No UMR documents, internal URLs, member data, PHI, or credentials are included. Do not enter real case information. The prototype does not connect to any UMR system, decide coverage or payer responsibility, or authorize corrections. Consult current approved Performance Support Documents (PSDs) for actual work.
-
-## Suggested next iterations
-1. Add branching based on research findings, with mandatory PSD checkpoints.
-2. Add a fictional system-navigation screenshot library.
-3. Add a versioned, synthetic workflow catalog and unit tests.
-4. Evaluate an internal deployment only after organizational approval and security review.
+## Safety and limitations
+Educational demonstration only. Not official UMR policy or a production claims tool. Never enter PHI, real claims, member/provider identifiers, credentials, confidential data, or internal PSD text. No live systems are connected. The app cannot determine coverage, payer responsibility, or authorize corrections. Consult approved current PSDs for actual work.
